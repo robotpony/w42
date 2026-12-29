@@ -8,6 +8,9 @@ tags:
   - writing
   - projects
 description: I found my spark again this year, and it had nothing to do with AI.
+banner:
+  src: 2026/12/maze-spark-unravel.jpg
+  alt: "AI-generated watercolour banner, made with OpenAI's image API from a prompt by Claude, chosen by Bruce: a tight maze of ink lines on blue washes at the left, loosening into a single flowing line that runs past orange and red flowers to a small bright spark"
 ---
 Last January I left a note to myself in my daily log:
 
