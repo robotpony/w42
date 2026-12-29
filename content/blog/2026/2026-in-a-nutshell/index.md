@@ -35,6 +35,16 @@ And there were bigger things:
 - [Thwarter](https://github.com/robotpony/thwarter) builds interactive fiction out of Markdown files, because I still think in rooms and exits.
 - [Warped Cards](https://github.com/robotpony/warped-cards) is what happens when you add jokers to cribbage and don't stop there.
 
+And there were many new ideas, all of them started in December:
+
+- **Frugal bot** reads the grocery flyers, works out what things really cost per 100 g, and tells me when the food we buy is on sale. Eventually it'll cost out my recipes, too.
+- **Door games** asks what the turn-based games we used to dial into on a BBS would look like today, chunky graphics and all.
+- **Warped RPG worlds** is a role-playing game set inside an unfinished game, where each era plays by its own decade's rules. It starts in 1977, with wireframe corridors and no colour.
+- **Game design principles** collects what I think makes games fun, with examples and anti-examples, so I can argue with myself in writing.
+- **Tell me a story** is a writing tool for bouncing story ideas back and forth with an AI, while it keeps track of the characters and plot lines.
+
+Some of these are barely more than a plan and a pile of notes. That's my favourite stage.
+
 And I started writing here again, after a long quiet stretch.
 
 ## It's a wide list
