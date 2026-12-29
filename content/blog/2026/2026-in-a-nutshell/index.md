@@ -47,7 +47,7 @@ And there were many new ideas, all of them started in December:
 - **Game design principles** collects what I think makes games fun, with examples and anti-examples, so I can argue with myself in writing.
 - **Tell me a story** is a writing tool for bouncing story ideas back and forth with an AI, while it keeps track of the characters and plot lines.
 
-Some of these are barely more than a plan and a pile of notes. That's my favourite stage.
+Everything in both lists has a full design behind it, with mocks and prototypes to match, and a few are already released.
 
 And I started writing here again, after a long quiet stretch.
 
@@ -79,7 +79,7 @@ If you've lost your own spark, I can't tell you where it went. But I'd start wit
 
 ## The year in pictures
 
-Everything above, in roughly the order it showed up. Some of these are finished, some are mocks, and the newest are still words in a design doc.
+Everything above, in roughly the order it showed up. A few of these are released, and the rest are designs, mocks, and prototypes.
 
 {{< carousel >}}
 ![Thwarter in a terminal, opening the escape room: a Demo Room with an EXIT door, a rubber duck watching you debug, and a sign shouting WELCOME at nobody in particular.](thwarter-demo-room.png "**Thwarter.** Started in July 2025, worked on all year. The escape room, playing in the terminal.")
