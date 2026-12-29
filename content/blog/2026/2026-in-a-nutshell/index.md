@@ -9,7 +9,7 @@ tags:
   - projects
 description: I found my spark again this year, and it had nothing to do with AI.
 ---
-In January I left a note to myself in my daily log:
+Last January I left a note to myself in my daily log:
 
 > *Be more yourself. AKA, don't be afraid to be yourself. Lean into your craycray.*
 
