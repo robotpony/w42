@@ -23,7 +23,7 @@ What helped was a rest. I took time off in the summer, walked a lot, and spent s
 
 I can tell when I'm doing well by how many odd little projects I have on the go. By that measure, it was a very good year.
 
-There were games. I ran myself a [summer game jam](https://jams.warpedvisions.org/), aiming for the sort of games I played and wrote in the early 80s. There's a maze, based on one I wrote in 1981, a fruit drop puzzler, a space shooter that runs in circles, and a tower defense game where you fend off office workers with corporate disincentives. Nobody asked for that last one.
+There were games. I ran myself a [summer game jam](https://jams.warpedvisions.org/), aiming for the sort of games I played and wrote in the early 80s. There's a maze, based on one I wrote in 1981, a fruit drop puzzler, and a space shooter that runs in circles. There's also a design for a tower defense game where you fend off office workers with corporate disincentives. Nobody asked for that one, so it's still a design.
 
 Then I went digging through screenshots of programs I wrote in the early 90s, for the Atari ST and early Windows, and [rebuilt eight of them](https://github.com/robotpony/retro-demos). One is a CD player. One is a blackjack game called Bruce's 21, because I was never shy about naming things.
 
@@ -76,3 +76,25 @@ Well, the best parts of me, at least. The impatience can stay home.
 So that's the plan for 2027: do the things I love, and see what falls out. There's a score app to finish, and I keep coming back to an idea about teaching. I expect at least one more game nobody asked for.
 
 If you've lost your own spark, I can't tell you where it went. But I'd start with something you made before anybody was paying you to, and make a small, rough version of it this week. Mine was that maze. The first version took about three hours.
+
+## The year in pictures
+
+Everything above, in roughly the order it showed up. Some of these are finished, some are mocks, and the newest are still words in a design doc.
+
+{{< carousel >}}
+![Thwarter in a terminal, opening the escape room: a Demo Room with an EXIT door, a rubber duck watching you debug, and a sign shouting WELCOME at nobody in particular.](thwarter-demo-room.png "**Thwarter.** Started in July 2025, worked on all year. The escape room, playing in the terminal.")
+![Two game jam games, one above the other: a blue maze with monsters and traps, and Gyri #4, a red ship under two flowers of enemies on a vector grid.](game-jam-maze-and-gyri.png "**Game jam.** July. The maze from 1981, and Gyri #4.")
+![Two more game jam games: an elevator shaft between floors of rooms, and coloured blocks falling over a city skyline toward a small truck.](game-jam-mission-and-falling.png "**More jam.** July. A puzzle about a mission, and a puzzle about things falling.")
+![Three retro demos on grey: Bruce's 21 with embossed grey cards on green felt, the Cinqtris title over red and green bars, and an LED CD player.](retro-demos-cards-and-lights.png "**Retro demos.** August. Bruce's 21, Cinqtris, and the CD player, rebuilt from early 90s screenshots.")
+![Two retro demo windows on teal: a dialog that says Welcome to Bruce's Windows, and a black and red Tank Status Window.](retro-demos-windows.png "**Bruce's Windows.** August. I drew my own windows, naturally.")
+![Scorekeep's score sheets for 4-Card Golf, Dice 10,000, and Gin Rummy, scattered like paper, with made-up players.](scorekeep-sheets.png "**Scorekeep.** September. Sheets that look like the paper they replace.")
+![The Bruce loves to cook home page: Our family cookbook, a search box for 224 recipes, and tags for mains, methods, burgers, and sauces.](cookbook-home.png "**Bruce loves to cook.** September. The family cookbook, 224 recipes and counting.")
+![Space Command's Today view in the light palette, with a focus card at the top, then a list of tasks and an idea.](space-command-today.png "**Space Command.** October. One thing to do next, then everything else.")
+![A Warped Cards turn: a grid of playing cards with the crib down one side, the hand along the bottom, and a run of 3, 4, 5, 5 picked out.](warped-cards-turn.png "**Warped Cards.** November. Cribbage, with a grid and jokers.")
+![Three versions of the same maze board: a green 8-bit cartridge look, a cream and orange 70s board game look, and a neon vector arcade look.](warped-cards-maze.png "**Maze mocks.** November. Three looks for the board in Warped Cards: cartridge, 70s board game, and vector arcade.")
+![A mock of Frugal bot's deals page: this week's deals from three grocery stores, with apples on sale first.](frugal-bot-deals.png "**Frugal bot.** December. A mock of the week's deals, starting with apples.")
+![A sample door game screen in terminal colours: The Well, with 10 gold, no rope, 3 turns left, and choices to go down the well, buy rope, or quit.](door-games-the-well.png "**Door games.** December. The sample door from the spec, drawn as it might look.")
+![White capitals on black: a giant rat attacks, the fighter hits, the rat misses, the mage casts Spark, the rat is toast, and the mage has forgotten Spark again.](warped-rpg-1977.png "**Warped RPG worlds.** December. A fight in the 1977 era, from the design notes.")
+![Two principles as text: Constraints create play, and Poking fun at genres.](game-design-principles.png "**Game design principles.** December. Two of the principles so far.")
+![A mock of the story tool's side panel: scene 2 at Harrow Light, open storylines, a secret, and two timelines.](storyteller-panel.png "**Tell me a story.** December. A mock of the panel that keeps track of the story, with an invented one in it.")
+{{< /carousel >}}
