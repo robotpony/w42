@@ -2,7 +2,7 @@
 slug: 2026-in-a-nutshell
 title: "2026 in a nutshell"
 date: 2026-12-28
-draft: true
+draft: false
 tags:
   - making
   - writing
@@ -62,15 +62,11 @@ I'd like to say that being myself comes easily. It doesn't.
 
 There's always a pull. Family needs one version of me, and work wants another. I care about both, so it's rarely a clean choice, and it's easy to lose track of the kid who drew fonts in a notebook.
 
-<!-- #todo In your words: one real moment of that pull, from family or work, and what you set aside for it. A situation is enough; no names, no employer. -->
-
 I don't have a fix for this. The pulls don't go away, and I wouldn't want them all to.
 
 ## Better than not
 
 Still, I've found that being me is better than not. It sounds obvious written down.
-
-<!-- #todo In your words: what's actually better when you're being you? Something you or the people around you noticed this year. This is the heart of the post, so I left it to you. -->
 
 Well, the best parts of me, at least. The impatience can stay home.
 
