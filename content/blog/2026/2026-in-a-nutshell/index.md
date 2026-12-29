@@ -34,6 +34,7 @@ And there were bigger things:
 - [Space Command](https://space-command.ca/) finds the plans and to-dos scattered through my text files and shows me what's next. It's free and open source, and I use it every day.
 - [Thwarter](https://github.com/robotpony/thwarter) builds interactive fiction out of Markdown files, because I still think in rooms and exits.
 - [Warped Cards](https://github.com/robotpony/warped-cards) is what happens when you add jokers to cribbage and don't stop there.
+- [Warped Claude](https://github.com/robotpony/warped-claude) is how I work, written down as a set of plugins for Claude Code: how I write, build software, plan products, and run a whole team of agents. It may be the best thing I've made yet. And yes, I see the irony.
 
 And there were many new ideas, all of them started in December:
 
@@ -83,6 +84,7 @@ Everything above, in roughly the order it showed up. Some of these are finished,
 
 {{< carousel >}}
 ![Thwarter in a terminal, opening the escape room: a Demo Room with an EXIT door, a rubber duck watching you debug, and a sign shouting WELCOME at nobody in particular.](thwarter-demo-room.png "**Thwarter.** Started in July 2025, worked on all year. The escape room, playing in the terminal.")
+![The six plugins in Warped Claude, listed as folders: commander, product, mx, warped, vault, and eat, each with a line on what it does.](warped-claude-plugins.png "**Warped Claude.** Started in October 2025, and grown into six plugins this December. How I work, as text files.")
 ![Two game jam games, one above the other: a blue maze with monsters and traps, and Gyri #4, a red ship under two flowers of enemies on a vector grid.](game-jam-maze-and-gyri.png "**Game jam.** July. The maze from 1981, and Gyri #4.")
 ![Two more game jam games: an elevator shaft between floors of rooms, and coloured blocks falling over a city skyline toward a small truck.](game-jam-mission-and-falling.png "**More jam.** July. A puzzle about a mission, and a puzzle about things falling.")
 ![Three retro demos on grey: Bruce's 21 with embossed grey cards on green felt, the Cinqtris title over red and green bars, and an LED CD player.](retro-demos-cards-and-lights.png "**Retro demos.** August. Bruce's 21, Cinqtris, and the CD player, rebuilt from early 90s screenshots.")
