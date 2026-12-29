@@ -15,7 +15,7 @@ Last January I left a note to myself in my daily log:
 
 I tagged it as a principle, in the same entry where I grumbled about a wobbly server. It took me most of the year to follow my own advice.
 
-I found my spark again in 2026, and it had nothing to do with AI. That's a strange thing to write at the end of this particular year, when every person I meet asks me about AI once they know what I do. I use it daily, and it helped me build a lot of what's below. But a faster way to build things doesn't help much when you've forgotten why you like building them.
+I found my spark again this year, and it had nothing to do with AI. That's a strange thing to write these days, when every person I meet asks me about AI once they know what I do. I use it daily, and it helped me build a lot of what's below. But a faster way to build things doesn't help much when you've forgotten why you like building them.
 
 What helped was a rest. I took time off in the summer, walked a lot, and spent some time by the ocean. Then I started making things again, for no better reason than I wanted to.
 
