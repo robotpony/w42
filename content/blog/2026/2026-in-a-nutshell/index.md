@@ -26,7 +26,7 @@ What helped was a rest. I took time off in the summer, walked a lot, and spent s
 
 I can tell when I'm doing well by how many odd little projects I have on the go. By that measure, it was a very good year.
 
-There were games. I ran myself a [summer game jam](https://jams.warpedvisions.org/), aiming for the sort of games I played and wrote in the early 80s. There's a maze, based on one I wrote in 1981, a fruit drop puzzler, and a space shooter that runs in circles. There's also a design for a tower defense game where you fend off office workers with corporate disincentives. Nobody asked for that one, so it's still a design.
+There were games. I ran myself a [summer game jam](https://jams.warpedvisions.org/), aiming for the sort of games I played and wrote in the early 80s. There's a maze, based on one I wrote in 1981, a game about catching what falls off a bomber, and a space shooter that runs in circles. There's also a design for a tower defense game where you fend off office workers with corporate disincentives. Nobody asked for that one, so it's still a design.
 
 Then I went digging through screenshots of programs I wrote in the early 90s, for the Atari ST and early Windows, and [rebuilt eight of them](https://github.com/robotpony/retro-demos). One is a CD player. One is a blackjack game called Bruce's 21, because I was never shy about naming things.
 
@@ -47,7 +47,7 @@ And there were many new ideas, all of them started in December:
 - **Game design principles** collects what I think makes games fun, with examples and anti-examples, so I can argue with myself in writing.
 - **Tell me a story** is a writing tool for bouncing story ideas back and forth with an AI, while it keeps track of the characters and plot lines.
 
-Everything in both lists has a full design behind it, with mocks and prototypes to match, and a few are already released.
+Everything in both lists has a design behind it, most have mocks or a working prototype, and a few are already released.
 
 And I started writing here again, after a long quiet stretch.
 
@@ -82,10 +82,10 @@ If you've lost your own spark, I can't tell you where it went. But I'd start wit
 Everything above, in roughly the order it showed up. A few of these are released, and the rest are designs, mocks, and prototypes.
 
 {{< carousel >}}
-![Thwarter in a terminal, opening the escape room: a Demo Room with an EXIT door, a rubber duck watching you debug, and a sign shouting WELCOME at nobody in particular.](thwarter-demo-room.png "**Thwarter.** Started in July 2025, worked on all year. The escape room, playing in the terminal.")
+![Thwarter in a terminal, opening the escape room: a Demo Room with an EXIT door, a rubber duck watching you debug, and a sign shouting WELCOME at nobody in particular.](thwarter-demo-room.png "**Thwarter.** Started in July 2025, and mostly built this November. The escape room, playing in the terminal.")
 ![The six plugins in Warped Claude, listed as folders: commander, product, mx, warped, vault, and eat, each with a line on what it does.](warped-claude-plugins.png "**Warped Claude.** Started in October 2025, and grown into six plugins this December. How I work, as text files.")
 ![Two game jam games, one above the other: a blue maze with monsters and traps, and Gyri #4, a red ship under two flowers of enemies on a vector grid.](game-jam-maze-and-gyri.png "**Game jam.** July. The maze from 1981, and Gyri #4.")
-![Two more game jam games: an elevator shaft between floors of rooms, and coloured blocks falling over a city skyline toward a small truck.](game-jam-mission-and-falling.png "**More jam.** July. A puzzle about a mission, and a puzzle about things falling.")
+![Two more game jam games: an elevator shaft between floors of rooms, and coloured blocks falling over a city skyline toward a small train.](game-jam-mission-and-falling.png "**More jam.** July. A puzzle about a mission, and a puzzle about things falling.")
 ![Three retro demos on grey: Bruce's 21 with embossed grey cards on green felt, the Cinqtris title over red and green bars, and an LED CD player.](retro-demos-cards-and-lights.png "**Retro demos.** August. Bruce's 21, Cinqtris, and the CD player, rebuilt from early 90s screenshots.")
 ![Two retro demo windows on teal: a dialog that says Welcome to Bruce's Windows, and a black and red Tank Status Window.](retro-demos-windows.png "**Bruce's Windows.** August. I drew my own windows, naturally.")
 ![Scorekeep's score sheets for 4-Card Golf, Dice 10,000, and Gin Rummy, scattered like paper, with made-up players.](scorekeep-sheets.png "**Scorekeep.** September. Sheets that look like the paper they replace.")
